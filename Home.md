@@ -12,7 +12,7 @@ rails g model User name:string
 # Person
 The Person was initially created by:
 ```
-rails g model Person name:string references:user
+rails g model Person name:string user:references
 ```
 # Connect Person to Address
 ```
