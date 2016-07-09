@@ -14,6 +14,10 @@ The Person was initially created by:
 ```
 rails g model Person name:string user:references
 ```
+You then have to modify the `person.rb` file so that the `belongs_to` line looks like this:
+```
+  belongs_to :user, optional: true
+```
 # Connect Person to Address
 ```
 rails g model AddressPerson address:references person:references type:string
