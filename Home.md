@@ -20,5 +20,5 @@ You then have to modify the `person.rb` file so that the `belongs_to` line looks
 ```
 # Connect Person to Address
 ```
-rails g model AddressPerson address:references person:references type:string
+rails g model AddressPerson address:references person:references address_type:string
 ```
